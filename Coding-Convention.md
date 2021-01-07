@@ -90,3 +90,11 @@ print(hugo_diaz.instrument)
 ```python
 in_ = 'Tango'
 ```
+---
+VSCode: `.vscode/settings.json`
+```javascript
+{
+  "editor.formatOnSave": true,
+  "python.formatting.provider": "black"
+}
+```
